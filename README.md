@@ -1,9 +1,8 @@
 <h1 align="center">
   <p align="center"><img src="https://komarev.com/ghpvc/?username=martin-lechene&label=Profile%20views&color=a733dd&style=square" alt="martin-lechene" /></p>
-  <p><strong>Martin Lechêne</strong><br/>
-  Senior Full Stack Dev. · SaaS & open source · Belgium · remote</p>
+  <p><strong>Martin Lechêne</strong>
+  Senior Full Stack Dev. & CTO </p>
   <p>
-    <a href="https://martin.lechene.be"><img src="https://img.shields.io/badge/Portfolio-martin.lechene.be-a733dd?style=for-the-badge"/></a>
     <a href="https://martinlechene.com"><img src="https://img.shields.io/badge/Site-martinlechene.com-555?style=for-the-badge"/></a>
     <a href="https://www.linkedin.com/in/martin-lechene"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   </p>
