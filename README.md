@@ -1,16 +1,10 @@
 <h1 align="center">
-  <p align="center"><img src="https://komarev.com/ghpvc/?username=martin-lechene&label=Profile%20views&color=a733dd&style=square" alt="martin-lechene" /></p>
-  <p><strong>Martin Lechêne</strong>
   Senior Full Stack Dev. & CTO </p>
   <p>
     <a href="https://martinlechene.com"><img src="https://img.shields.io/badge/Site-martinlechene.com-555?style=for-the-badge"/></a>
     <a href="https://www.linkedin.com/in/martin-lechene"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   </p>
 </h1>
-
-**Building production SaaS and more products since 2017.** TOSA PHP 933/1000. Currently: [DOG&DEV](https://doganddev.eu), [Vetzy](https://vetzy.eu), [PanelRP](https://panelrp.com).
-**CTO** chez [Proporio](https://propor.io)
----
 
 ## Featured (best of)
 
@@ -21,13 +15,14 @@
 | **PanelRP** | Real-time RP server panel (API + WebSocket) | [panelrp.com](https://panelrp.com) |
 | **Vetzy** | Veterinary appointment SaaS (B2B/B2C) | [vetzy.eu](https://vetzy.eu) |
 | **VoyRoad** |Travel manager | [voyroad.doganddev.eu](https://voyroad.doganddev.eu) |
+| **Pexxoo** | System Communication and Community | [pexxoo.doganddev.eu](https://pexxoo.doganddev.eu) |
 | **GitChat** | Real-time dev messaging + GitHub | [gitchat.doganddev.eu](https://gitchat.doganddev.eu) |
 | **Peppol Laravel Invoices** | E-invoicing UBL for Laravel — Belgium/EU compliance | [github.com/martin-lechene/peppol-package-laravel](https://github.com/martin-lechene/peppol-package-laravel) |
 | **itsme-laravel** | Itsme® authentication for Laravel 12+ | [github.com/martin-lechene/itsme-laravel](https://github.com/martin-lechene/itsme-laravel) |
 | **laravel-euria** | Laravel package + Euria AI (Infomaniak) | [github.com/martin-lechene/laravel-euria](https://github.com/martin-lechene/laravel-euria) |
-| **Odoo Builder** | Odoo Module Generator | [odoo-builder.doganddev.eu](https://odoo-builder.doganddev.eu)
-| **Laroo** | Odoo platform rebuild for Laravel | [laroo.doganddev.eu](https://laroo.doganddev.eu/)
-| **StreamCrea** | Web Stream Manager| [streamcrea.com](https://streamcrea.com)
+| **Odoo Builder** | Odoo Module Generator | [odoo-builder.doganddev.eu](https://odoo-builder.doganddev.eu) |
+| **Laroo** | Odoo platform rebuild for Laravel | [laroo.doganddev.eu](https://laroo.doganddev.eu/) |
+| **StreamCrea** | Web Stream Manager | [streamcrea.com](https://streamcrea.com) |
 
 # Packages / scripts / Tools Open Source
 - [Peppol Laravel Invoices](https://github.com/martin-lechene/peppol-package-laravel)
@@ -50,14 +45,13 @@
 - [Apache manager](https://github.com/martin-lechene/apache-manager)
 
 # Customers
-- **[DOG&DEV](https://doganddev.eu)** — Agency & product studio (Vetzy, PanelRP, GitChat, Lodate, …)
-- **[@panelrp](https://github.com/panelrp)** — Open-source RP panel org
-- **[AnHosting](https://anhosting.fr)** — Game hosting (co-founder)
-- **[AnDevs](https://andevs.fr)** — Dev team (co-founder)
-- **[MyConsultation](https://myconsultation.be)** — Healthcare scheduling (+2M RDV)
-- **[GoCar](https://gocar.be)** — Car marketplace (Laravel)
-- **[TomatoPHP](https://github.com/tomatophp)** — OSS contributor
-- **Egonix** — NFC profiles *(closed)*
+- **[AnHosting](https://anhosting.fr)**
+- **[Kazren](https://kazren.com)**
+- **[AnDevs](https://andevs.fr)** 
+- **[MyConsultation](https://myconsultation.be)**
+- **[GoCar](https://gocar.be)** 
+- **[TomatoPHP](https://github.com/tomatophp)**
+- **Egonix** — NFC Cards profiles new generation
 - **[Canell SPRL](https://canell.be)** · **Roll Mops Interactive** · **QuelsProjets** · **Noct-tale** · **CheckThisToo** · **LydHosting** · **[JobForDev](https://github.com/JobForDev)** · ...
 
 # Blog
@@ -71,5 +65,6 @@
 - [More on Medium](https://medium.com/@martinlechene)
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=martin-lechene&label=Profile%20views&color=a733dd&style=square" alt="martin-lechene" />
   <a href="https://github.com/martin-lechene"><img src="https://img.shields.io/github/followers/martin-lechene?style=social" alt="GitHub followers"/></a>
 </p>
