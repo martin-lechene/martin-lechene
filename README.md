@@ -7,11 +7,6 @@
     <a href="https://martinlechene.com"><img src="https://img.shields.io/badge/Site-martinlechene.com-555?style=for-the-badge"/></a>
     <a href="https://www.linkedin.com/in/martin-lechene"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   </p>
-  <p>
-    <a href="#"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/></a>
-    <a href="#"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/></a>
-    <a href="#"><img src="https://img.shields.io/badge/Livewire-F59E0B?style=for-the-badge"/></a>
-  </p>
 </h1>
 
 **Building production SaaS and more products since 2017.** TOSA PHP 933/1000. Currently: [DOG&DEV](https://doganddev.eu), [Vetzy](https://vetzy.eu), [PanelRP](https://panelrp.com).
