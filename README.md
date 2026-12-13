@@ -22,12 +22,18 @@
 
 | Project | What it is | Link |
 |---------|------------|------|
+| **DOG&DEV** | Web Agency Belgium | [doganddev.eu](https://doganddev.eu/) 
+| **Propor.io** | Property management made easier with the help of AI. | [propor.io](https://propor.io) |
+| **PanelRP** | Real-time RP server panel (API + WebSocket) | [panelrp.com](https://panelrp.com) |
+| **Vetzy** | Veterinary appointment SaaS (B2B/B2C) | [vetzy.eu](https://vetzy.eu) |
+| **VoyRoad** |Travel manager | [voyroad.doganddev.eu](https://voyroad.doganddev.eu) |
+| **GitChat** | Real-time dev messaging + GitHub | [gitchat.doganddev.eu](https://gitchat.doganddev.eu) |
 | **Peppol Laravel Invoices** | E-invoicing UBL for Laravel — Belgium/EU compliance | [github.com/martin-lechene/peppol-package-laravel](https://github.com/martin-lechene/peppol-package-laravel) |
 | **itsme-laravel** | Itsme® authentication for Laravel 12+ | [github.com/martin-lechene/itsme-laravel](https://github.com/martin-lechene/itsme-laravel) |
 | **laravel-euria** | Laravel package + Euria AI (Infomaniak) | [github.com/martin-lechene/laravel-euria](https://github.com/martin-lechene/laravel-euria) |
-| **PanelRP** | Real-time RP server panel (API + WebSocket) | [panelrp.com](https://panelrp.com) |
-| **Vetzy** | Veterinary appointment SaaS (B2B/B2C) | [vetzy.eu](https://vetzy.eu) |
-| **GitChat** | Real-time dev messaging + GitHub | [gitchat.doganddev.eu](https://gitchat.doganddev.eu) |
+| **Odoo Builder** | Odoo Module Generator | [odoo-builder.doganddev.eu](https://odoo-builder.doganddev.eu)
+| **Laroo** | Odoo platform rebuild for Laravel | [laroo.doganddev.eu](https://laroo.doganddev.eu/)
+| **StreamCrea** | Web Stream Manager| [streamcrea.com](https://streamcrea.com)
 
 **Enterprise impact:** MyConsultation.be (+2M appointments) · Gocar.be (Laravel 7→10, -40% DB load)
 
@@ -35,32 +41,12 @@
 
 # Products & platforms
 
-- **[DOG&DEV](https://doganddev.eu)** — Web agency & product studio (SaaS, APIs, AI)
-- **[Vetzy](https://vetzy.eu)** — Veterinary appointment platform
-- **[PanelRP](https://PanelRP.com)** — Real-time roleplay server panel (FiveM, Minecraft, DayZ, GMod…)
-- **[GitChat](https://gitchat.doganddev.eu/)** — Developer messaging + GitHub
-- **[Lodate](https://lodate.doganddev.eu)** — Social dating & meetups (dates, friends, local activities)
-- **[Fin Nexus](https://finnexus.doganddev.eu/)** — Finance SaaS with AI
-- **[DiscoBot](https://discobot.doganddev.eu)** — Discord bot marketplace
-- **[StreamCrea](https://streamcrea.com)** — Creator streaming *(past / not actively promoted)*
-- **[TaskAI](https://github.com/martin-lechene/taskai-app)** — AI task management (desktop)
-- **[Odoo Builder](https://odoo-builder.doganddev.eu)** — AI Odoo module generator
-- **[Laroo](https://laroo.doganddev.eu)** — Laravel ERP-inspired platform
 - **[Gardeveterinaires](https://gardeveterinaire.eu)** — Emergency vet availability
-- **[OlaCars](https://olacars.doganddev.eu)** — Luxury car sales platform
-- **Digila** — Web profiles & statistics
-- **[Pulse Color](https://github.com/martin-lechene/pulsecolor)** — UI/UX synced with audio
-- **[Soundrak](https://github.com/martin-lechene/soundrak)** — Tone.js music generator
-- **[Musecture](https://github.com/martin-lechene/musecture)** — Interactive audio art
-- **[ImmoAnalytics](https://github.com/martin-lechene/immoanalytics)** — Immoweb analytics & scraping
-- **TravelFirst** — Premium travel (invitation only)
-- **Staravel** — Laravel web installer GUI
 - **[Database of the Knowledge of Humanity](https://databaseoftheknowledgeofhumanity.com)**
 - **[Freedium Chrome Extension](https://github.com/martin-lechene/freedium-extension)**
 - **[Auto Add in playlist YouTube](https://github.com/martin-lechene/auto-add-in-playlist-youtube)**
 - **[Laravel Storage Backup](https://github.com/ibnu-sahid/laravel-storage-backup)** — Contributor
 - **[El-Arcade](https://github.com/martin-lechene/el-arcade)** — FiveM arcade script
-- **Discord bots** — Arma 3, FiveM (QBCore/ESX), DayZ
 - **YOUR PROJECT?** — [contact@doganddev.eu](mailto:contact@doganddev.eu)
 
 # Packages / scripts
