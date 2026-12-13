@@ -35,23 +35,7 @@
 | **Laroo** | Odoo platform rebuild for Laravel | [laroo.doganddev.eu](https://laroo.doganddev.eu/)
 | **StreamCrea** | Web Stream Manager| [streamcrea.com](https://streamcrea.com)
 
-**Enterprise impact:** MyConsultation.be (+2M appointments) · Gocar.be (Laravel 7→10, -40% DB load)
-
----
-
-# Products & platforms
-
-- **[Gardeveterinaires](https://gardeveterinaire.eu)** — Emergency vet availability
-- **[Database of the Knowledge of Humanity](https://databaseoftheknowledgeofhumanity.com)**
-- **[Freedium Chrome Extension](https://github.com/martin-lechene/freedium-extension)**
-- **[Auto Add in playlist YouTube](https://github.com/martin-lechene/auto-add-in-playlist-youtube)**
-- **[Laravel Storage Backup](https://github.com/ibnu-sahid/laravel-storage-backup)** — Contributor
-- **[El-Arcade](https://github.com/martin-lechene/el-arcade)** — FiveM arcade script
-- **YOUR PROJECT?** — [contact@doganddev.eu](mailto:contact@doganddev.eu)
-
-# Packages / scripts
-
-## Laravel
+# Packages / scripts / Tools Open Source
 - [Peppol Laravel Invoices](https://github.com/martin-lechene/peppol-package-laravel)
 - [Itsme OAuth](https://github.com/martin-lechene/itsme-laravel)
 - [laravel-euria](https://github.com/martin-lechene/laravel-euria)
@@ -64,23 +48,14 @@
 - [eBox Entreprise Secure](https://github.com/martin-lechene/eBox-laravel)
 - [Bytez IA Integration](https://github.com/martin-lechene/bytez-laravel)
 - [Changelogs Generator](https://github.com/martin-lechene/laravel-github-changelog)
-
-## Chrome extension
 - [RemovePaywalls](https://github.com/martin-lechene/removepaywalls-extension)
 - [Freedium Anti-PayWall](https://github.com/martin-lechene/freedium-extension)
 - [Auto Add in playlist YouTube](https://github.com/martin-lechene/auto-add-in-playlist-youtube)
-
-## FiveM (GTA V)
 - [El Arcade](https://github.com/martin-lechene/el-arcade)
-
-## VSCode extension
 - [LaraTools](https://github.com/martin-lechene/laratools-vscode-extension)
-
-## Server tools
 - [Apache manager](https://github.com/martin-lechene/apache-manager)
 
-# Work & clients
-
+# Customers
 - **[DOG&DEV](https://doganddev.eu)** — Agency & product studio (Vetzy, PanelRP, GitChat, Lodate, …)
 - **[@panelrp](https://github.com/panelrp)** — Open-source RP panel org
 - **[AnHosting](https://anhosting.fr)** — Game hosting (co-founder)
@@ -89,9 +64,9 @@
 - **[GoCar](https://gocar.be)** — Car marketplace (Laravel)
 - **[TomatoPHP](https://github.com/tomatophp)** — OSS contributor
 - **Egonix** — NFC profiles *(closed)*
-- **[Canell SPRL](https://canell.be)** · **Roll Mops Interactive** · **QuelsProjets** · **Noct-tale** · **CheckThisToo** · **LydHosting** · **[JobForDev](https://github.com/JobForDev)**
+- **[Canell SPRL](https://canell.be)** · **Roll Mops Interactive** · **QuelsProjets** · **Noct-tale** · **CheckThisToo** · **LydHosting** · **[JobForDev](https://github.com/JobForDev)** · ...
 
-# Articles (selected)
+# Blog
 
 - [Itsme® integration for Laravel 12](https://medium.com/@martinlechene/secure-your-belgian-company-seamless-itsme-integration-for-laravel-12-da53a9b4fb24)
 - [Laravel migrations in production](https://medium.com/@martinlechene/les-migrations-laravel-en-prod-le-guide-a-z-pour-ne-rien-casser-ou-presque-e22ac9ab8aec)
